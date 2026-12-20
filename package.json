@@ -9,6 +9,7 @@
       "types": "./dist/index.d.ts"
     }
   },
+  "funding": "https://github.com/sponsors/Rajaniraiyn",
   "author": {
     "name": "Rajaniraiyn",
     "email": "rajaniraiyn@gmail.com",
